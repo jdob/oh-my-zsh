@@ -112,7 +112,7 @@ function omz-splatoon {
 }
 
 function omz-halloween {
-  C_BORDER="%F{099q}"  
+  C_BORDER="%F{099}"  
   C_TEXT="%F{214}"
 
   export COLOR_BORDER=$C_BORDER
@@ -122,6 +122,29 @@ function omz-halloween {
   export COLOR_EXTRA=$C_TEXT
 }
 
+function omz-pumpkin {
+  C_BORDER="%F{208}"  
+  C_TEXT_INNER="%F{034}"
+  C_TEXT_OUTER="%F{112}"
+
+  export COLOR_BORDER=$C_BORDER
+  export COLOR_VENV=$C_TEXT_INNER
+  export COLOR_CWD=$C_TEXT_OUTER
+  export COLOR_GIT=$C_TEXT_INNER
+  export COLOR_EXTRA=$C_TEXT_OUTER
+}
+
+function omz-dracula {
+  C_BORDER="%F{242}"  
+  C_TEXT_INNER="%F{254}"
+  C_TEXT_OUTER="%F{196}"
+
+  export COLOR_BORDER=$C_BORDER
+  export COLOR_VENV=$C_TEXT_INNER
+  export COLOR_CWD=$C_TEXT_OUTER
+  export COLOR_GIT=$C_TEXT_INNER
+  export COLOR_EXTRA=$C_TEXT_OUTER
+}
 
 # Set the colors so they can be overridden in .zshrc
 if [ -z "$COLOR_BORDER" ]; then
