@@ -137,13 +137,23 @@ function omz-pumpkin {
 function omz-dracula {
   C_BORDER="%F{242}"  
   C_TEXT_INNER="%F{254}"
-  C_TEXT_OUTER="%F{196}"
+  C_TEXT_OUTER="%F{009}"
 
   export COLOR_BORDER=$C_BORDER
   export COLOR_VENV=$C_TEXT_INNER
   export COLOR_CWD=$C_TEXT_OUTER
   export COLOR_GIT=$C_TEXT_INNER
   export COLOR_EXTRA=$C_TEXT_OUTER
+}
+
+function omz-thanksgiving {
+  C_BORDER="%F{094}"
+  
+  export COLOR_BORDER=$C_BORDER
+  export COLOR_CWD="%F{009}"
+  export COLOR_VENV="%F{184}"
+  export COLOR_GIT="%F{208}"
+  export COLOR_EXTRA="%F{223}"
 }
 
 # Set the colors so they can be overridden in .zshrc
