@@ -156,6 +156,18 @@ function omz-thanksgiving {
   export COLOR_EXTRA="%F{223}"
 }
 
+function omz-xmas-1 {
+  C_BORDER="%F{070}"
+  C_TEXT="%F{009}"
+
+  export COLOR_BORDER=$C_BORDER
+  export COLOR_VENV=$C_TEXT
+  export COLOR_CWD=$C_TEXT
+  export COLOR_GIT=$C_TEXT
+  export COLOR_EXTRA=$C_TEXT
+}
+
+
 # Set the colors so they can be overridden in .zshrc
 if [ -z "$COLOR_BORDER" ]; then
   COLOR_BORDER=%{$PR_LIGHT_BLUE%}
